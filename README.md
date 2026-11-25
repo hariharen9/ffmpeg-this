@@ -364,5 +364,5 @@ Contributions are welcome! Please see the [Contributing Guidelines](CONTRIBUTING
 MIT License. See [LICENSE](LICENSE) for details.
 
 <p align="center">
-    Made with ❤️ by <a href="https://hariharen.site">Hariharen</a>
+    Made with ❤️ by <a href="https://hariharen.space">Hariharen</a>
 </p>

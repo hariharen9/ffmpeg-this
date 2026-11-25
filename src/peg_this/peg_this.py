@@ -555,7 +555,7 @@ def main_menu():
             console.print("[bold magenta]Thanks for using peg_this![/bold magenta]")
             console.print("[dim]Your Studio in a (nut)Shell 😉.[/dim]")
             console.print()
-            console.print("[dim italic]Built with ❤️ by [link=https://hariharen.site]Hariharen[/link][/dim italic]")
+            console.print("[dim italic]Built with ❤️ by [link=https://hariharen.space]Hariharen[/link][/dim italic]")
             break
 
         # Dispatch table: (substring_key, handler, file_filter)
